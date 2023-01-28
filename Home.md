@@ -68,16 +68,12 @@
 ### 헥사고날 아키텍처로 리아키텍처링
 
 최근 [만들면서 배우는 클린 아키텍처 책 스터디](https://codesoom.github.io/wiki/get-your-hands-dirty-on-clean-architecture/) 스터디를 진행했었습니다. 현재 프로젝트는 계층형 아키텍처로 기존 아키텍처는 레이어드 아키텍처 기반에 어설프게 DDD를 적용한 난잡한 구조였습니다. 유지관리에 용이하고 확장에 유연한 보다 꺠끗한 아키텍처 구축을 위해 헥사고날 아키텍처와 클린 아키텍처의 개념을 공부하고 프로젝트 구조를 개선하는 작업을 진행했습니다.
-해당과정에서 고민 한 점과 공부했던 부분들은 아래 블로그에 정리하였습니다  
-[만들면서 배우는 클린 아키텍처 책 스터디](https://codesoom.github.io/wiki/get-your-hands-dirty-on-clean-architecture/)
 
 ### 테스트 코드를 세분화하기
 
 기존 테스트 코드는 SpringBoot 통합 테스트로만 이루어져 있었습니다. 테스트의 기본 전제는 만드는 비용이 적고 유지보수하기 쉽고, 빨리 실행되고, 안정적인 작은 크기의 테스트들에 대해 높은 커버리지를 유지해야 합니다. 통합테스트는 비용이 많이 들고 실행이 느려 테스트의 커버리지에 부합하지 않습니다. 따라서 비용이 적고 실행이 빠른 테스트를 위해 단위 테스트를 적용하기 위해서 테스트 코드 작업을 진행했습니다.
 
 <img src="https://martinfowler.com/articles/practical-test-pyramid/testPyramid.png" width="50%" height="50%"/>  
-
-[실용적인 테스트 피라미드](https://martinfowler.com/articles/practical-test-pyramid.html)
 
 ## 프로젝트를 통해 느낀점
 
