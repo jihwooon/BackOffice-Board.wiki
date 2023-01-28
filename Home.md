@@ -102,3 +102,5 @@
 ## 프로젝트 관련 추가 포스팅
 
 - [만들면서 배우는 클린 아키텍처 책 스터디](https://codesoom.github.io/wiki/get-your-hands-dirty-on-clean-architecture/)
+- [실용적인 테스트 피라미드](https://martinfowler.com/articles/practical-test-pyramid.html)
+
