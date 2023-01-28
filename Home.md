@@ -51,6 +51,12 @@
 ## E-R 다이어그램
 <img src="https://user-images.githubusercontent.com/68071599/214483854-0314334b-1286-435a-bd2b-0af71f8f07d8.png" width="50%" height="50%"/>  
 
+## 시스템 아키텍쳐
+
+## WAS 아키텍처
+
+### 패키징 구조 예시
+
 ## 핵심 기능
 
 ### 헥사고날 아키텍처로 리아키텍처링
