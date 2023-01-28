@@ -63,7 +63,7 @@
 ### 패키징 구조 예시
 <img src="https://user-images.githubusercontent.com/68071599/215277127-ee460bbd-5412-40b8-9157-253da2c4b1a7.jpg" width="30%" height="30%"/>  
 
-## 핵심 기능
+## 기능 구현
 
 ### 헥사고날 아키텍처로 리아키텍처링
 
