@@ -78,6 +78,8 @@
 
 [출처: [The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html)]
 
+### osiv 의 잘못된 활용
+현재 로직은 osiv를 잘못된 활용 예제 중 하나입니다. 이를 잘 활용하기 위해서 osiv를 어떻게 사용해야 하고 맞는 로직으로 수정해야 하는 작업이 필요합니다.
 
 ## 프로젝트를 통해 느낀점
 
