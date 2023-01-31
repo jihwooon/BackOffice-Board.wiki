@@ -68,6 +68,7 @@
 ### 헥사고날 아키텍처로 리아키텍처링
 
 최근 [만들면서 배우는 클린 아키텍처 책 스터디](https://codesoom.github.io/wiki/get-your-hands-dirty-on-clean-architecture/) 스터디를 진행했었습니다. 현재 프로젝트는 계층형 아키텍처로 기존 아키텍처는 레이어드 아키텍처 기반에 어설프게 DDD를 적용한 난잡한 구조였습니다. 유지관리에 용이하고 확장에 유연한 보다 꺠끗한 아키텍처 구축을 위해 헥사고날 아키텍처와 클린 아키텍처의 개념을 공부하고 프로젝트 구조를 개선하는 작업을 진행했습니다.
+<img src="https://user-images.githubusercontent.com/68071599/215652157-f9525306-388a-449f-ac60-6bdbef729963.png" width="50%" height="50%"/>  
 
 ### 테스트 코드를 세분화하기
 
