@@ -34,7 +34,6 @@
 - Mockito
 - Restdoc
 - AssertJ
-- Restdoc
 - p6spy
 
 ### 프론트(추후 개발 예정)
