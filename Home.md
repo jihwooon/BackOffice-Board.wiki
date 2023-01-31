@@ -76,6 +76,8 @@
 기존 테스트 코드는 SpringBoot 통합 테스트로만 이루어져 있었습니다. 테스트의 기본 전제는 만드는 비용이 적고 유지보수하기 쉽고, 빨리 실행되고, 안정적인 작은 크기의 테스트들에 대해 높은 커버리지를 유지해야 합니다. 통합테스트는 비용이 많이 들고 실행이 느려 테스트의 커버리지에 부합하지 않습니다. 따라서 비용이 적고 실행이 빠른 테스트를 위해 단위 테스트를 적용하기 위해서 테스트 코드 세분화 작업을 진행했습니다.
 
 <img src="https://martinfowler.com/articles/practical-test-pyramid/testPyramid.png" width="50%" height="50%"/>  
+[출처: [The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html)]
+
 
 ## 프로젝트를 통해 느낀점
 
